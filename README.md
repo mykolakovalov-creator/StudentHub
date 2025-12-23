@@ -34,8 +34,8 @@
 
 | Головна (Home) | Профіль (Profile) |
 |:---:|:---:|
-| ![Home Screen](screenshots/home.png) | ![Profile Screen](screenshots/profile.png) |
+| ![Home Screen](screenshots/home.jpg) | ![Profile Screen](screenshots/profile.jpg) |
 
 | Завдання (Tasks) | Здоров'я (Health) |
 |:---:|:---:|
-| ![Tasks Screen](screenshots/tasks.png) | ![Health Screen](screenshots/health.png) |
+| ![Tasks Screen](screenshots/tasks.jpg) | ![Health Screen](screenshots/health.jpg) |
